@@ -61,7 +61,7 @@ class QAChainHandler:
         ]
         
         return {
-            "answer": response["answer"],
+            "answer": response["result"],  # RetrievalQA returns its answer under "result"
             "source_documents": response["source_documents"],
             "formatted_sources": formatted_sources
         }
